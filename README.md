@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](https://link-to-video) · [Live App](https://your-app.streamlit.app)
+[Demo Video](https://link-to-video) · [Live App](https://cst1510-mvrlp4ahevnixvzuanbmvr.streamlit.app/)
 
 <img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
 
@@ -108,40 +108,4 @@ CST1510/
 │   └── test_project.py      # pytest tests
 ├── DATA/                    # Raw data and SQLite file (app.db not committed)
 ├── fetch_data.py            # Downloads data from the CISA feed
-├── load_data.py             # Cleans data and loads it into SQLite
-├── .streamlit/
-│   └── secrets.toml         # API key (not committed)
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-The `Lab_*` folders in the repository hold my weekly lab work.
-
-## Security
-
-- Passwords are hashed and salted with **bcrypt**; plain-text passwords are never stored.
-- All SQL uses **parameterised queries** to prevent SQL injection, and column names are checked against the table's real columns.
-- API keys are kept in `.streamlit/secrets.toml`, which is listed in `.gitignore`.
-- Protected pages call `require_login()`, which checks `st.session_state` and stops logged-out users.
-
-## Deployment (optional)
-
-The app is deployed on **Streamlit Community Cloud**. To deploy your own copy:
-
-1. Push the repository to GitHub.
-2. Create a new app at [share.streamlit.io](https://share.streamlit.io) and select `main.py`.
-3. Paste the contents of `secrets.toml` under *Settings → Secrets*.
-
-The online copy starts with an empty database because `app.db` is not stored on GitHub.
-
-## Author
-
-**Malak Hosa** · M01117594 · [GitHub](https://github.com/MalakHosa233)
-Built for **CST1510**, Middlesex University.
-
-## Acknowledgements
-
-- **Data:** [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), US Cybersecurity and Infrastructure Security Agency
-- **Libraries:** [requests](https://docs.python-requests.org/en/latest/index.html), [Streamlit](https://docs.streamlit.io/), [bcrypt](https://pypi.org/project/bcrypt/), [pandas](https://pandas.pydata.org/), [openai](https://pypi.org/project/openai/), [pytest](https://docs.pytest.org/)
-- **Generative AI:** Claude (by Anthropic) helped me write and explain the code, the report and this README. I reviewed everything and can explain each file. The Ask AI page itself uses the Groq API.
+├── load_data.
